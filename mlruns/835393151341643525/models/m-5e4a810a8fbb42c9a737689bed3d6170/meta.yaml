@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/ASUS%20ROG%20STRIX/Documents/TP2%20DL/mlruns/835393151341643525/models/m-5e4a810a8fbb42c9a737689bed3d6170/artifacts
+creation_timestamp: 1762243339453
+experiment_id: '835393151341643525'
+last_updated_timestamp: 1762243345270
+model_id: m-5e4a810a8fbb42c9a737689bed3d6170
+model_type: null
+name: model_Adam
+source_run_id: 0b746bbfe08e4f988d48f65be92b5447
+status: 2
+status_message: null

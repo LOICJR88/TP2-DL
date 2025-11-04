@@ -1,0 +1,23 @@
+echo "tensorflow
+numpy
+flask
+mlflow
+matplotlib" > requirements.txt
+
+pip install -r requirements.txt
+
+#à executer dans l'ordre
+# Exercice 1
+python train_model_tp2_ex1.py
+
+# Exercice 2
+python train_model_tp2_ex2.py
+
+# Exercice 3
+python train_model_tp2_ex3.py
+
+# Exercice 4
+python train_model_tp2_ex4.py
+
+#Visualiser mlflow
+mlflow ui

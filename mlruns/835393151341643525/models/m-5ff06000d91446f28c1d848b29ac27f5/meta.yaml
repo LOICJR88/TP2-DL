@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/ASUS%20ROG%20STRIX/Documents/TP2%20DL/mlruns/835393151341643525/models/m-5ff06000d91446f28c1d848b29ac27f5/artifacts
+creation_timestamp: 1762243300899
+experiment_id: '835393151341643525'
+last_updated_timestamp: 1762243306406
+model_id: m-5ff06000d91446f28c1d848b29ac27f5
+model_type: null
+name: model_RMSprop
+source_run_id: e01d7af4c98e4d27bbcb00b887e8baf0
+status: 2
+status_message: null

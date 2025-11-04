@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/ASUS%20ROG%20STRIX/Documents/TP2%20DL/mlruns/835393151341643525/91c54d9311144afea6d5369423db26a8/artifacts
+end_time: 1762243239725
+entry_point_name: ''
+experiment_id: '835393151341643525'
+lifecycle_stage: active
+run_id: 91c54d9311144afea6d5369423db26a8
+run_name: Optimizer_SGD
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762243210004
+status: 3
+tags: []
+user_id: ASUS ROG STRIX

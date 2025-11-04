@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/ASUS%20ROG%20STRIX/Documents/TP2%20DL/mlruns/835393151341643525/models/m-8404a34137804f87a938eef43897d86f/artifacts
+creation_timestamp: 1762243233027
+experiment_id: '835393151341643525'
+last_updated_timestamp: 1762243239716
+model_id: m-8404a34137804f87a938eef43897d86f
+model_type: null
+name: model_SGD
+source_run_id: 91c54d9311144afea6d5369423db26a8
+status: 2
+status_message: null

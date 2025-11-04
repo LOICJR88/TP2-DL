@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/ASUS%20ROG%20STRIX/Documents/TP2%20DL/mlruns/835393151341643525/e01d7af4c98e4d27bbcb00b887e8baf0/artifacts
+end_time: 1762243306413
+entry_point_name: ''
+experiment_id: '835393151341643525'
+lifecycle_stage: active
+run_id: e01d7af4c98e4d27bbcb00b887e8baf0
+run_name: Optimizer_RMSprop
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762243269571
+status: 3
+tags: []
+user_id: ASUS ROG STRIX

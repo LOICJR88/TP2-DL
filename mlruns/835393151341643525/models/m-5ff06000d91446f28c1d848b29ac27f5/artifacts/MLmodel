@@ -1,0 +1,22 @@
+artifact_path: file:///C:/Users/ASUS%20ROG%20STRIX/Documents/TP2%20DL/mlruns/835393151341643525/models/m-5ff06000d91446f28c1d848b29ac27f5/artifacts
+flavors:
+  python_function:
+    data: data
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.tensorflow
+    python_version: 3.11.4
+  tensorflow:
+    code: null
+    data: data
+    keras_version: 2.13.0
+    model_type: keras
+    save_format: tf
+mlflow_version: 3.5.0
+model_id: m-5ff06000d91446f28c1d848b29ac27f5
+model_size_bytes: 3342435
+model_uuid: m-5ff06000d91446f28c1d848b29ac27f5
+prompts: null
+run_id: e01d7af4c98e4d27bbcb00b887e8baf0
+utc_time_created: '2025-11-04 08:01:40.946168'
